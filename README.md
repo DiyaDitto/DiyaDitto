@@ -1,6 +1,110 @@
-💫 About Me:
-👋 Hello, I'm Diya Ditto<br><br>🎓 B.Tech Computer Science Graduate<br><br>💻 Aspiring Software Engineer | Web Development | Cybersecurity & Cloud Enthusiast<br><br>I'm a Computer Science graduate passionate about technology, software development, and building practical solutions. I enjoy exploring new technologies, strengthening my programming fundamentals, and turning ideas into working applications.<br><br>With an interest in both software development and cybersecurity, I'm exploring modern web technologies, Linux, cloud computing, and secure application development.<br><br>I'm continuously learning through hands-on projects, experimentation, and problem-solving, with the goal of growing into a versatile software engineer who can build reliable, scalable, and secure applications.<br><br>I believe in learning by building, writing clean code, understanding technology from its fundamentals, and improving through consistent practice.<br><br>🚀 Skills<br><br>Programming Languages<br>C C++ Java Python JavaScript<br><br>Frontend Development<br>HTML5 CSS3 React Tailwind CSS<br><br>Backend & Web Technologies<br>Node.js REST APIs Web Development<br><br>Cybersecurity & Cloud<br>Linux Ubuntu Cybersecurity Fundamentals Cloud Computing Docker (Learning)<br><br>Tools & Platforms<br>Git GitHub VS Code Vercel<br><br>🧩 Featured Projects<br><br>I'm passionate about learning through practical implementation and building projects that strengthen my development skills.<br><br>Web Development Projects<br>Building responsive websites and interactive web applications using modern frontend technologies.<br><br>Cybersecurity Projects<br>Exploring security fundamentals, Linux environments, and practical cybersecurity concepts through hands-on experiments.<br><br>Software Development Projects<br>Developing applications and programming solutions to strengthen problem-solving, coding, and software engineering fundamentals.<br><br>Explore My Repositories<br><br>🌱 Currently Exploring<br><br>Cybersecurity and Ethical Hacking Fundamentals<br><br>Linux and Ubuntu<br><br>Cloud Computing and Deployment<br><br>Full Stack Web Development<br><br>Docker and DevOps Fundamentals<br><br>Software Engineering and Problem Solving<br><br>🎯 Goals<br><br>Build impactful projects with real-world applications<br><br>Strengthen programming and problem-solving skills<br><br>Develop secure and scalable web applications<br><br>Gain practical experience in cybersecurity and cloud technologies<br><br>Continuously grow as a software engineer  add connect with me<br><br>📫 Connect With Me<br><br>I'm always open to connecting with fellow developers, collaborating on interesting projects, and exploring new opportunities in technology.
+# 💫 About Me
 
+👋 Hello, I'm **Diya Ditto**
+
+🎓 B.Tech Computer Science Graduate
+
+💻 Aspiring Software Engineer | Web Development | Cybersecurity & Cloud Enthusiast
+
+I'm a Computer Science graduate passionate about technology, software development, and building practical solutions. I enjoy exploring new technologies, strengthening my programming fundamentals, and turning ideas into working applications.
+
+With an interest in both software development and cybersecurity, I'm exploring modern web technologies, Linux, cloud computing, and secure application development.
+
+I'm continuously learning through hands-on projects, experimentation, and problem-solving, with the goal of growing into a versatile software engineer who can build reliable, scalable, and secure applications.
+
+I believe in learning by building, writing clean code, understanding technology from its fundamentals, and improving through consistent practice.
+
+---
+
+🚀 Skills
+
+💻 Programming Languages
+
+C | C++ | Java | Python | JavaScript
+
+🎨 Frontend Development
+
+HTML5 | CSS3 | React | Tailwind CSS
+
+⚙️ Backend & Web Technologies
+
+Node.js | REST APIs | Web Development
+
+🔐 Cybersecurity & Cloud
+
+Linux | Ubuntu | Cybersecurity Fundamentals | Cloud Computing | Docker (Learning)
+
+🛠️ Tools & Platforms
+
+Git | GitHub | VS Code | Vercel
+
+---
+🧩 Featured Projects
+
+I'm passionate about learning through practical implementation and building projects that strengthen my development skills.
+
+🌐 Web Development Projects
+
+Building responsive websites and interactive web applications using modern frontend technologies.
+
+🔐 Cybersecurity Projects
+
+Exploring security fundamentals, Linux environments, and practical cybersecurity concepts through hands-on experiments.
+
+💻 Software Development Projects
+
+Developing applications and programming solutions to strengthen problem-solving, coding, and software engineering fundamentals.
+
+🔗Explore My Repositories:[GitHub Projects](https://github.com/diyaditto?tab=repositories)
+
+---
+
+🌱 Currently Exploring
+
+- Cybersecurity and Ethical Hacking Fundamentals
+- Linux and Ubuntu
+- Cloud Computing and Deployment
+- Full Stack Web Development
+- Docker and DevOps Fundamentals
+- Software Engineering and Problem Solving
+
+---
+
+🎯 Goals
+
+- Build impactful projects with real-world applications
+- Strengthen programming and problem-solving skills
+- Develop secure and scalable web applications
+- Gain practical experience in cybersecurity and cloud technologies
+- Continuously grow as a software engineer
+
+---
+
+ 📫 Connect With Me
+
+I'm always open to connecting with fellow developers, collaborating on interesting projects, sharing ideas, and exploring new opportunities in technology.
+
+🤝 Let's Connect!
+
+🌐  LinkedIn:[Diya Ditto](https://linkedin.com/in/diya-ditto)
+
+📧 Email:[diyadittop@gmail.com](mailto:diyadittop@gmail.com)
+
+💻 GitHub: [@diyaditto](https://github.com/diyaditto)
+
+---
+
+🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/diya-ditto)
+
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:diyadittop@gmail.com)
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=diyaditto&icon=0&color=0)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/diya-ditto) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:diyadittop@gmail.com) 
