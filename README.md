@@ -6,14 +6,24 @@
 
 💻 Aspiring Software Engineer | Web Development | Cybersecurity & Cloud Enthusiast
 
-I'm a Computer Science graduate passionate about technology, software development, and building practical solutions. I enjoy exploring new technologies, strengthening my programming fundamentals, and turning ideas into working applications.
+I'm a Computer Science graduate exploring software engineering, product development and emerging technologies.
 
-With an interest in both software development and cybersecurity, I'm exploring modern web technologies, Linux, cloud computing, and secure application development.
+My GitHub is a collection of my learning journey, technical experiments, project explorations and attempts to turn ideas into practical solutions.
 
-I'm continuously learning through hands-on projects, experimentation, and problem-solving, with the goal of growing into a versatile software engineer who can build reliable, scalable, and secure applications.
+Areas I've explored
 
-I believe in learning by building, writing clean code, understanding technology from its fundamentals, and improving through consistent practice.
+- Java, SQL and Backend Development
+- Full-Stack Web Development
+- Artificial Intelligence and Machine Learning
+- Cloud Computing
+- Cybersecurity
+- Product Development and MVP Exploration
 
+Not every repository represents a completed product. Some represent experiments, learning milestones and ideas that I'm still exploring.
+
+I believe engineering is not just about knowing technologies, but understanding how to apply them to solve meaningful problems.
+
+Learning, experimenting and building — one idea at a time. 🚀
 ---
 
 🚀 Skills
